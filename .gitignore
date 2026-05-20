@@ -22,6 +22,19 @@ pnpm-debug.log*
 *.sln
 *.sw?
 
+
+# 3D模型数据
+public/MS2_IFCTiles/
+public/Sanbaiti02IFC_Tile/
+public/data/
+
+
+
+
+
 public/libs
 auto-imports.d.ts
-components.d.ts
+components.d.tspublic/MS2_IFCTiles/ 
+public/Sanbaiti02IFC_Tile/ 
+public/data/ 
+node_modules/ 
